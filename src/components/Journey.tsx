@@ -5,7 +5,7 @@ const journey = [
   {
     period: '2010 – 2013',
     role: 'PL/SQL & Java Developer',
-    company: 'Cognizant · T-Systems, Pune, India',
+    company: 'Cognizant, Pune, India',
     colour: '#737373',
     story: `Started as a Java developer after fast-track training — then immediately landed on a PL/SQL project I wasn't hired for. Learned on the job, became one of the trusted juniors, and discovered my first big lesson: everyone must understand what they're working towards, no matter how small their role.`,
     learning: 'Real-world experience is the best teacher.',
@@ -13,7 +13,7 @@ const journey = [
   {
     period: '2013 – 2018',
     role: 'L3 Engineer → L2 Lead → DevOps → Java Dev → Solution Architect',
-    company: 'Cognizant · Telefonica O2, UK',
+    company: 'Cognizant, UK',
     colour: '#D4791A',
     story: `Five roles in five years. Joined a chaotic vendor transition, spent 12-hour days documenting everything, automated away 50% of the ticket volume with a Java utility built in spare time. Was sent to London when my son was 40 days old to rescue a project in the red. Turned it around in weeks. Ended the chapter as a Solution Architect migrating legacy apps to AWS with 3 days to spare before the deadline.`,
     learning: 'Skills matter more than labels. Document everything. Automate the boring stuff.',
@@ -21,7 +21,7 @@ const journey = [
   {
     period: '2019 – 2022',
     role: 'Sr. IT Business Analyst & Integration Architect',
-    company: 'Cognizant · Network Rail Telecoms, UK',
+    company: 'Cognizant, UK',
     colour: '#1B7A8A',
     story: `Learned what proper requirements management looks like. Championed automation in a resistant organisation. Had a coffee conversation that turned into a project saving thousands of hours of manual reporting — and proved that the best way to sell a new tool is to solve a real, painful problem for a real person who really needs it.`,
     learning: 'An IT change without a business change is just an expensive illusion.',
@@ -29,7 +29,7 @@ const journey = [
   {
     period: '2022 – Present',
     role: 'Sr. System Architect → Solution Architect',
-    company: 'DXC Technology · Velonetic, London',
+    company: 'DXC Technology, London',
     colour: '#0F4C5C',
     story: `Joined a large-scale industry transformation programme. Standardised hiring processes, founded an Architecture Guild, shaped requirements and designed a cross-domain billing capability from scratch — including rebuilding stakeholder confidence at a critical point — and started building an AI Agent as a personal innovation project. The work is bigger than ever — and so is the learning.`,
     learning: 'Growing a community of like-minded people is one of the most rewarding things you can do.',
