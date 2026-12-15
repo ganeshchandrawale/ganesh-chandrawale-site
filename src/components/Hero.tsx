@@ -114,7 +114,7 @@ export default function Hero() {
             style={{ animation: 'fadeUp 0.7s ease 0.8s both' }}
           >
             {[
-              { num: '15+', label: 'Years in tech' },
+              { num: '16+', label: 'Years in tech' },
               { num: '4', label: 'Industries served' },
               { num: '10+', label: 'Roles & disciplines' },
             ].map((stat) => (

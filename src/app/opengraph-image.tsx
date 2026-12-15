@@ -48,7 +48,7 @@ export default async function Image() {
         {/* Bottom: stats row */}
         <div style={{ display: 'flex', gap: '48px', borderTop: '1px solid #e5e5e5', paddingTop: '28px' }}>
           {[
-            { num: '15+', label: 'Years in tech' },
+            { num: '16+', label: 'Years in tech' },
             { num: 'AWS', label: 'Cloud Architecture' },
             { num: 'API', label: 'Design & Governance' },
             { num: 'AI', label: 'Integration Patterns' },
