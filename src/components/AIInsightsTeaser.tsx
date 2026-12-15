@@ -5,6 +5,13 @@ import { ArrowRight } from 'lucide-react'
 
 const featuredInsights = [
   {
+    title: 'The Hidden Cost of AI at Work: Part 1 - Shifting the Burden',
+    excerpt: 'As AI adoption accelerates, we are discovering that the promise of efficiency often masks a quieter cost: the burden of review and verification. What happens when the tool designed to save time actually creates more work?',
+    date: '15 Dec 2026',
+    readTime: '9 min read',
+    slug: 'the-hidden-cost-of-ai-at-work-part-1'
+  },
+  {
     title: 'The Backstage Crew of Enterprise IT: Why Metadata Management Dictates the Success of Modern Architecture and AI',
     excerpt: 'In enterprise IT, your data strategy, your microservices, and your shiny new generative AI platforms are the stars on stage. Metadata management is the backstage crew.',
     date: '10 Jun 2026',
