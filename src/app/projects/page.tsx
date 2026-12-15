@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/projects' },
   openGraph: {
     title: 'Notable Work | Ganesh Chandrawale — Solution Architect',
-    description: 'Real work, real outcomes. Notable projects from 15+ years in enterprise technology.',
+    description: 'Real work, real outcomes. Notable projects from 16+ years in enterprise technology.',
     url: `${BASE_URL}/projects`,
     type: 'website',
   },

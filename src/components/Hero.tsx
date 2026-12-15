@@ -85,7 +85,7 @@ export default function Hero() {
             className="font-body text-base md:text-lg text-ink-500 max-w-xl leading-relaxed mb-10"
             style={{ animation: 'fadeUp 0.7s ease 0.5s both' }}
           >
-            15+ years turning complex business problems into elegant technology solutions —
+            16+ years turning complex business problems into elegant technology solutions —
             from writing Java code in Pune to architecting cloud transformations in London.
           </p>
 

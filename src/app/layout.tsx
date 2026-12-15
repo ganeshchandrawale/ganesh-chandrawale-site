@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: '%s | Ganesh Chandrawale',
   },
   description:
-    'Ganesh Chandrawale is a Solution Architect with 15+ years of experience in digital transformation, AWS cloud architecture, microservices, REST API design and IT strategy.',
+    'Ganesh Chandrawale is a Solution Architect with 16+ years of experience in digital transformation, AWS cloud architecture, microservices, REST API design and IT strategy.',
 
   // ── Keywords (still worth including for some search engines) ─────────────
   keywords: [
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     siteName: 'Ganesh Chandrawale',
     title: 'Ganesh Chandrawale — Solution Architect | Digital Transformation',
     description:
-      'Solution Architect with 15+ years experience in AWS, microservices, API design and digital transformation. Based in London. Writing about technology, leadership and the future of work.',
+      'Solution Architect with 16+ years experience in AWS, microservices, API design and digital transformation. Based in London. Writing about technology, leadership and the future of work.',
     images: [
       {
         url: '/og-image.png',
@@ -74,7 +74,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Ganesh Chandrawale — Solution Architect',
     description:
-      'Solution Architect with 15+ years in digital transformation, AWS and API architecture.',
+      'Solution Architect with 16+ years in digital transformation, AWS and API architecture.',
     images: ['/og-image.png'],
   },
 
@@ -105,7 +105,7 @@ const personJsonLd = {
   url: BASE_URL,
   jobTitle: 'Solution Architect',
   description:
-    'Solution Architect with 15+ years of experience in digital transformation, AWS, microservices and API architecture.',
+    'Solution Architect with 16+ years of experience in digital transformation, AWS, microservices and API architecture.',
   worksFor: {
     '@type': 'Organization',
     name: 'Independent',

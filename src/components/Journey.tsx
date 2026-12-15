@@ -67,7 +67,7 @@ export default function Journey() {
           </span>
         </div>
         <h2 className="reveal font-display text-4xl md:text-5xl font-bold text-[#0F4C5C] leading-tight mb-4">
-          15 years of showing up<br />
+          16 years of showing up<br />
           <em className="font-normal text-ink-700">and figuring it out.</em>
         </h2>
         <p className="reveal font-body text-base text-ink-500 max-w-xl mb-16 leading-relaxed">

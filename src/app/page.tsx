@@ -15,12 +15,12 @@ import RedirectHandler from '@/components/RedirectHandler'
 export const metadata: Metadata = {
   title: 'Ganesh Chandrawale — Solution Architect | Digital Transformation',
   description:
-    'Ganesh Chandrawale is a Solution Architect with 15+ years experience in AWS, microservices, REST API design and digital transformation.',
+    'Ganesh Chandrawale is a Solution Architect with 16+ years experience in AWS, microservices, REST API design and digital transformation.',
   alternates: { canonical: '/' },
   openGraph: {
     title: 'Ganesh Chandrawale — Solution Architect | Digital Transformation',
     description:
-      'Solution Architect with 15+ years experience in AWS, microservices and digital transformation.',
+      'Solution Architect with 16+ years experience in AWS, microservices and digital transformation.',
     url: 'https://ganeshchandrawale.info',
   },
 }
@@ -32,7 +32,7 @@ const webPageJsonLd = {
   '@type': 'WebPage',
   name: 'Ganesh Chandrawale — Solution Architect',
   description:
-    'Personal website and blog of Ganesh Chandrawale, Solution Architect based in London with 15+ years in digital transformation, AWS cloud, microservices and API architecture.',
+    'Personal website and blog of Ganesh Chandrawale, Solution Architect based in London with 16+ years in digital transformation, AWS cloud, microservices and API architecture.',
   url: BASE_URL,
   breadcrumb: {
     '@type': 'BreadcrumbList',
@@ -51,7 +51,7 @@ const faqJsonLd = {
       name: 'Who is Ganesh Chandrawale?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Ganesh Chandrawale is a Solution Architect with 15+ years of experience in digital transformation, AWS cloud architecture, microservices and REST API design. Based in London, UK.',
+        text: 'Ganesh Chandrawale is a Solution Architect with 16+ years of experience in digital transformation, AWS cloud architecture, microservices and REST API design. Based in London, UK.',
       },
     },
     {

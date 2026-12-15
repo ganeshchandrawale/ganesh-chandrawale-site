@@ -14,7 +14,7 @@ export const metadata: Metadata = {
   alternates: { canonical: '/blog' },
   openGraph: {
     title: 'Blog | Ganesh Chandrawale — Solution Architect',
-    description: 'Thoughts on architecture, leadership, tech decisions and lessons from 15+ years in enterprise IT.',
+    description: 'Thoughts on architecture, leadership, tech decisions and lessons from 16+ years in enterprise IT.',
     url: `${BASE_URL}/blog`,
     type: 'website',
   },

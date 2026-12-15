@@ -49,7 +49,7 @@ export default function About() {
               </p>
               <p>
                 That pattern — show up, learn fast, solve the hard thing — has defined every
-                chapter of the last 15 years. From Pune to London, from writing shell scripts at
+                chapter of the last 16 years. From Pune to London, from writing shell scripts at
                 midnight to designing cloud architectures for some of the UK's largest programmes.
               </p>
               <p>
