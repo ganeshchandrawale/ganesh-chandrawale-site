@@ -5,6 +5,13 @@ import { ArrowRight } from 'lucide-react'
 
 const featuredInsights = [
   {
+    title: 'The Hidden Cost of AI at Work: Part 2 - Sounding the Same, Trying to Sound Human',
+    excerpt: 'AI-generated emails have become the norm, but their uniformity is changing how we read, write, and trust each other at work. We\'re paradoxically trying to humanise output from machines while surrendering our own voice.',
+    date: '20 Dec 2026',
+    readTime: '8 min read',
+    slug: 'the-hidden-cost-of-ai-at-work-part-2'
+  },
+  {
     title: 'The Hidden Cost of AI at Work: Part 1 - Shifting the Burden',
     excerpt: 'As AI adoption accelerates, we are discovering that the promise of efficiency often masks a quieter cost: the burden of review and verification. What happens when the tool designed to save time actually creates more work?',
     date: '15 Dec 2026',
@@ -38,13 +45,6 @@ const featuredInsights = [
     date: '27 Apr 2026',
     readTime: '10 min read',
     slug: 'ai_enabled_api_governance'
-  },
-  {
-    title: 'Architecture Assurance: Reconciling Intent Across the Distributed Web',
-    excerpt: 'In a modern enterprise, architecture is—and always will be—a Distributed Web of Artifacts.',
-    date: '31 Mar 2026',
-    readTime: '5 min read',
-    slug: 'architecture_assurance_article'
   }
 ]
 
