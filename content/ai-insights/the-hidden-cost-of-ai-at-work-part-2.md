@@ -1,6 +1,6 @@
 ---
 title: "The Hidden Cost of AI at Work: Part 2 - Sounding the Same, Trying to Sound Human"
-date: "2026-12-20"
+date: "2026-12-18"
 excerpt: "AI-generated emails have become the norm, but their uniformity is changing how we read, write, and trust each other at work. We are pushing AI to take over our daily communication, and in the same breath trying to fake back the human signal we gave away."
 readTime: "7 min read"
 linkedinPost: true
