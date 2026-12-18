@@ -1,4 +1,6 @@
 import { getAllBlogPosts, getAllAIInsights } from '@/lib/posts'
+import { CASE_STUDIES } from '@/lib/projects'
+import { WRITING_CATEGORIES } from '@/lib/themes'
 import { MetadataRoute } from 'next'
 
 export const dynamic = 'force-static'
@@ -17,36 +19,62 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 1.0,
     },
     {
-      url: `${BASE_URL}/blog/`,
+      url: `${BASE_URL}/thinking/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/work/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/writing/`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
       priority: 0.9,
+    },
+    {
+      url: `${BASE_URL}/about/`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${BASE_URL}/blog/`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.7,
     },
     {
       url: `${BASE_URL}/ai-insights/`,
       lastModified: new Date(),
       changeFrequency: 'weekly',
-      priority: 0.9,
+      priority: 0.7,
     },
     {
       url: `${BASE_URL}/projects/`,
       lastModified: new Date(),
       changeFrequency: 'monthly',
-      priority: 0.9,
-    },
-    {
-      url: `${BASE_URL}/projects/billing-transformation/`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/projects/settlements-london-market/`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly',
-      priority: 0.8,
+      priority: 0.7,
     },
   ]
+
+  const writingCategoryUrls: MetadataRoute.Sitemap = WRITING_CATEGORIES.map((cat) => ({
+    url: `${BASE_URL}/writing/${cat.id}/`,
+    lastModified: new Date(),
+    changeFrequency: 'weekly',
+    priority: 0.8,
+  }))
+
+  const projectUrls: MetadataRoute.Sitemap = CASE_STUDIES.map((study) => ({
+    url: `${BASE_URL}/projects/${study.slug}/`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }))
 
   const blogUrls: MetadataRoute.Sitemap = blogPosts.map((post) => ({
     url: `${BASE_URL}/blog/${post.slug}/`,
@@ -62,5 +90,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.7,
   }))
 
-  return [...staticPages, ...blogUrls, ...aiUrls]
+  return [
+    ...staticPages,
+    ...writingCategoryUrls,
+    ...projectUrls,
+    ...blogUrls,
+    ...aiUrls,
+  ]
 }

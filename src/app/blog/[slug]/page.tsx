@@ -100,7 +100,7 @@ export default async function BlogPost({ params }: { params: { slug: string } })
             <ol className="flex items-center gap-2 font-sans text-xs text-ink-400">
               <li><Link href="/" className="hover:text-[#D4791A] transition-colors">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li><Link href="/blog" className="hover:text-[#D4791A] transition-colors">Blog</Link></li>
+              <li><Link href="/writing/" className="hover:text-[#D4791A] transition-colors">Writing</Link></li>
               <li aria-hidden="true">/</li>
               <li className="text-ink-600 truncate max-w-[220px]">{post.title}</li>
             </ol>
@@ -161,8 +161,8 @@ export default async function BlogPost({ params }: { params: { slug: string } })
 
           {/* Footer nav — unchanged */}
           <div className="mt-16 pt-8 border-t border-ink-200 flex items-center justify-between flex-wrap gap-4">
-            <Link href="/blog" className="inline-flex items-center gap-2 font-sans text-sm text-ink-500 hover:text-[#D4791A] transition-colors">
-              <ArrowLeft size={14} aria-hidden="true" /> All posts
+            <Link href="/writing/" className="inline-flex items-center gap-2 font-sans text-sm text-ink-500 hover:text-[#D4791A] transition-colors">
+              <ArrowLeft size={14} aria-hidden="true" /> All writing
             </Link>
             <a
               href="https://www.linkedin.com/in/ganesh-chandrawale-7b734433/"
