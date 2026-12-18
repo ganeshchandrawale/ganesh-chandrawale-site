@@ -4,81 +4,53 @@ import '../styles/globals.css'
 const BASE_URL = 'https://ganeshchandrawale.info'
 
 export const metadata: Metadata = {
-  // ── Core ──────────────────────────────────────────────────────────────────
   title: {
-    default: 'Ganesh Chandrawale — Solution Architect | Digital Transformation',
+    default: 'Ganesh Chandrawale | Problem Solving, Technology & Ideas',
     template: '%s | Ganesh Chandrawale',
   },
   description:
-    'Ganesh Chandrawale is a Solution Architect with 16+ years of experience in digital transformation, AWS cloud architecture, microservices, REST API design and IT strategy.',
-
-  // ── Keywords (still worth including for some search engines) ─────────────
+    'Exploring complex problems across business, technology and people. Practical work, lessons and perspectives from Ganesh Chandrawale.',
   keywords: [
     'Ganesh Chandrawale',
-    'Ganesh Chandrawale Solution Architect',
-    'Chandrawale',
-    'Solution Architect London',
-    'Solution Architect UK',
-    'Business Analyst UK',
-    'IT Business Analyst',
-    'Digital Transformation Architect',
-    'Digital Transformation Consultant UK',
-    'AWS Solution Architect',
-    'Cloud Migration Architect',
-    'Microservices Architecture',
-    'REST API Design',
+    'Problem Solving',
+    'Solution Architecture',
+    'Business and Technology',
+    'Digital Transformation',
+    'AI and Future of Work',
     'API Governance',
-    'System Architect',
-    'Enterprise Architecture',
-    'London Market Insurance',
-    'IT Strategy Consultant',
-    'Tech Leadership',
-    'AI Enthusiast',
-    'Future of Work',
-    'SwaggerHub',
-    'Event Driven Architecture',
+    'Technology Leadership',
   ],
-
-  // ── Authors & Publisher ───────────────────────────────────────────────────
   authors: [{ name: 'Ganesh Chandrawale', url: BASE_URL }],
   creator: 'Ganesh Chandrawale',
   publisher: 'Ganesh Chandrawale',
-
-  // ── Canonical & Alternates ────────────────────────────────────────────────
   metadataBase: new URL(BASE_URL),
   alternates: {
     canonical: '/',
   },
-
-  // ── Open Graph (LinkedIn, Facebook, WhatsApp previews) ───────────────────
   openGraph: {
     type: 'website',
     locale: 'en_GB',
     url: BASE_URL,
     siteName: 'Ganesh Chandrawale',
-    title: 'Ganesh Chandrawale — Solution Architect | Digital Transformation',
+    title: 'Ganesh Chandrawale | Problem Solving, Technology & Ideas',
     description:
-      'Solution Architect with 16+ years experience in AWS, microservices, API design and digital transformation. Based in London. Writing about technology, leadership and the future of work.',
+      'Exploring complex problems across business, technology and people. Practical work, lessons and perspectives from Ganesh Chandrawale.',
     images: [
       {
         url: '/og-image.png',
         width: 1200,
         height: 630,
-        alt: 'Ganesh Chandrawale — Solution Architect',
+        alt: 'Ganesh Chandrawale | Problem Solving, Technology & Ideas',
       },
     ],
   },
-
-  // ── Twitter / X card ─────────────────────────────────────────────────────
   twitter: {
     card: 'summary_large_image',
-    title: 'Ganesh Chandrawale — Solution Architect',
+    title: 'Ganesh Chandrawale | Problem Solving, Technology & Ideas',
     description:
-      'Solution Architect with 16+ years in digital transformation, AWS and API architecture.',
+      'Exploring complex problems across business, technology and people. Practical work, lessons and perspectives from Ganesh Chandrawale.',
     images: ['/og-image.png'],
   },
-
-  // ── Robots ────────────────────────────────────────────────────────────────
   robots: {
     index: true,
     follow: true,
@@ -90,44 +62,35 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
-
-  // ── Verification (add your codes once you have them) ─────────────────────
   verification: {
-    google: 'iBrGG6Rvif1F7kyect61UjIChfWCKC2KnLpBx5w3s2A', // Cleaned up verification code
+    google: 'iBrGG6Rvif1F7kyect61UjIChfWCKC2KnLpBx5w3s2A',
   },
 }
 
-// ── JSON-LD Structured Data (Person schema — helps Google show rich results) ──
 const personJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   name: 'Ganesh Chandrawale',
   url: BASE_URL,
-  jobTitle: 'Solution Architect',
+  jobTitle: 'Lead Solution & Data Architect',
   description:
-    'Solution Architect with 16+ years of experience in digital transformation, AWS, microservices and API architecture.',
-  worksFor: {
-    '@type': 'Organization',
-    name: 'Independent',
-  },
+    'Exploring complex problems across business, technology and people. Practical work, lessons and perspectives from Ganesh Chandrawale.',
   knowsAbout: [
+    'Problem Solving',
     'Solution Architecture',
     'Digital Transformation',
-    'AWS Cloud',
-    'Microservices',
-    'REST API Design',
-    'IT Strategy',
     'Business Analysis',
-    'DevOps',
-    'AI and Machine Learning',
+    'AWS Cloud',
+    'API Governance',
+    'AI and Future of Work',
   ],
   sameAs: [
     'https://www.linkedin.com/in/ganesh-chandrawale-7b734433/',
-    'https://github.com',
+    'https://github.com/ganeshchandrawale',
   ],
   address: {
     '@type': 'PostalAddress',
-    addressLocality: 'London',
+    addressLocality: 'Witney',
     addressCountry: 'GB',
   },
 }
@@ -140,7 +103,6 @@ export default function RootLayout({
   return (
     <html lang="en">
       <head>
-        {/* JSON-LD structured data */}
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd) }}

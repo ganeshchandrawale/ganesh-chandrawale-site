@@ -101,7 +101,7 @@ export default async function AIInsightPost({ params }: { params: { slug: string
             <ol className="flex items-center gap-2 font-sans text-xs text-ink-400">
               <li><Link href="/" className="hover:text-[#D4791A] transition-colors">Home</Link></li>
               <li aria-hidden="true">/</li>
-              <li><Link href="/ai-insights" className="hover:text-[#D4791A] transition-colors">AI Insights</Link></li>
+              <li><Link href="/writing/ai-future-of-work/" className="hover:text-[#D4791A] transition-colors">AI &amp; Future of Work</Link></li>
               <li aria-hidden="true">/</li>
               <li className="text-ink-500 truncate max-w-[220px]">{post.title}</li>
             </ol>
@@ -162,8 +162,8 @@ export default async function AIInsightPost({ params }: { params: { slug: string
 
           {/* Footer nav — unchanged */}
           <div className="mt-16 pt-8 border-t border-ink-200 flex items-center justify-between flex-wrap gap-4">
-            <Link href="/ai-insights" className="inline-flex items-center gap-2 font-sans text-sm text-ink-500 hover:text-[#D4791A] transition-colors">
-              <ArrowLeft size={14} aria-hidden="true" /> All insights
+            <Link href="/writing/ai-future-of-work/" className="inline-flex items-center gap-2 font-sans text-sm text-ink-500 hover:text-[#D4791A] transition-colors">
+              <ArrowLeft size={14} aria-hidden="true" /> All AI &amp; Future of Work
             </Link>
             <a
               href="https://www.linkedin.com/in/ganesh-chandrawale-7b734433/"
